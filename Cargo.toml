@@ -1,0 +1,12 @@
+[package]
+name = "info-geometry-cert"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Information geometry on the simplex with numeric certificates: dual e/m geodesics, Bregman projections, natural gradient"
+repository = "https://github.com/SuperInstance/info-geometry-cert"
+readme = "README.md"
+keywords = ["info-geometry", "bregman", "natural-gradient", "kl-divergence", "certificates"]
+categories = ["mathematics", "science"]
+
+[dependencies]
